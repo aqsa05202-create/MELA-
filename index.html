@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b12">
+<title>B_K LIVE — Private Video Call</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark">B_K</span><span>LIVE</span></div><div class="private"><i></i> PRIVATE 1-TO-1</div></header>
+<main>
+  <section class="intro">
+    <p class="eyebrow">YOUR PRIVATE SPACE</p>
+    <h1>One room. <span>Two people.</span></h1>
+    <p class="sub">A private video call, just for the two of you.</p>
+  </section>
+
+  <section id="setup" class="panel">
+    <h2>Start a private call</h2>
+    <p class="muted">Create a room and share its code with one person, or enter a code you received.</p>
+    <button id="create" class="primary">Create private room</button>
+    <div class="or"><span>OR JOIN WITH A CODE</span></div>
+    <div class="joinrow"><input id="roomInput" maxlength="12" placeholder="Enter room code" autocomplete="off"><button id="join" class="secondary">Join</button></div>
+    <p id="setupStatus" class="status" role="status"></p>
+  </section>
+
+  <section id="call" class="hidden">
+    <div class="roombar"><div><span class="live-dot"></span><strong>PRIVATE CALL</strong><span id="roomLabel"></span></div><button id="copy" class="copy">Copy room code</button></div>
+    <div class="videos">
+      <article class="video-card"><video id="remoteVideo" autoplay playsinline></video><div id="remotePlaceholder" class="placeholder"><div class="avatar">👤</div><b>Waiting for the other person</b><small>Share your room code to invite one person</small></div><span class="video-label">OTHER PERSON</span></article>
+      <article class="video-card"><video id="localVideo" autoplay muted playsinline></video><div id="localPlaceholder" class="placeholder"><div class="avatar">YOU</div><b>Your camera preview</b></div><span class="video-label">YOU</span></article>
+    </div>
+    <p id="callStatus" class="status" role="status">Connecting…</p>
+    <div class="controls"><button id="mic" class="control">🎙️ <span>Mute mic</span></button><button id="camera" class="control">📷 <span>Turn camera off</span></button><button id="end" class="end">End call</button></div>
+    <p class="privacy-note">Only two connections are allowed in each room. Use a room code privately.</p>
+  </section>
+</main>
+<footer>B_K LIVE <span>•</span> Private video calling</footer>
+<script src="/app.js"></script>
+</body></html>
